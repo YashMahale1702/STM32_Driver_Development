@@ -1,0 +1,12 @@
+../Drivers/Src/stm32f446xx_spi.c:13:6:SPI_PeriClockControl	5
+../Drivers/Src/stm32f446xx_spi.c:33:6:SPI_Init	5
+../Drivers/Src/stm32f446xx_spi.c:96:6:SPI_DeInit	4
+../Drivers/Src/stm32f446xx_spi.c:110:6:SPI_SendData	6
+../Drivers/Src/stm32f446xx_spi.c:150:6:SPI_ReceiveData	5
+../Drivers/Src/stm32f446xx_spi.c:188:6:SPI_IRQ_ITConfig	2
+../Drivers/Src/stm32f446xx_spi.c:205:6:SPI_IRQ_PrioConfig	1
+../Drivers/Src/stm32f446xx_spi.c:216:6:NVIC_SPI_Enable	4
+../Drivers/Src/stm32f446xx_spi.c:226:9:SPI_SendData_IT	2
+../Drivers/Src/stm32f446xx_spi.c:248:9:SPI_ReceiveData_IT	2
+../Drivers/Src/stm32f446xx_spi.c:270:6:SPI_IRQHandler	9
+../Drivers/Src/stm32f446xx_spi.c:337:6:Configure_SSI	2

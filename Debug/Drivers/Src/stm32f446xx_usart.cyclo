@@ -1,0 +1,11 @@
+../Drivers/Src/stm32f446xx_usart.c:13:6:USART_PeriClockControl	8
+../Drivers/Src/stm32f446xx_usart.c:38:6:USART_Init	11
+../Drivers/Src/stm32f446xx_usart.c:105:6:USART_DeInit	7
+../Drivers/Src/stm32f446xx_usart.c:124:6:USART_SendData	4
+../Drivers/Src/stm32f446xx_usart.c:142:6:USART_ReceiveData	3
+../Drivers/Src/stm32f446xx_usart.c:161:6:USART_IRQ_ITConfig	2
+../Drivers/Src/stm32f446xx_usart.c:179:6:USART_IRQ_PrioConfig	1
+../Drivers/Src/stm32f446xx_usart.c:189:6:USART_IRQHandler	7
+../Drivers/Src/stm32f446xx_usart.c:235:6:NVIC_USART_Enable	4
+../Drivers/Src/stm32f446xx_usart.c:245:6:USART_SendData_IT	2
+../Drivers/Src/stm32f446xx_usart.c:264:6:USART_ReceiveData_IT	2

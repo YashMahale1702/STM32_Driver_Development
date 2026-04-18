@@ -1,0 +1,13 @@
+../Drivers/Src/stm32f446xx_gpio.c:14:6:GPIO_Init	32	static
+../Drivers/Src/stm32f446xx_gpio.c:85:6:GPIO_DeInit	16	static
+../Drivers/Src/stm32f446xx_gpio.c:103:6:GPIO_PeriClockControl	16	static
+../Drivers/Src/stm32f446xx_gpio.c:129:9:GPIO_ReadFromInputPin	16	static
+../Drivers/Src/stm32f446xx_gpio.c:133:10:GPIO_ReadFromInputPort	16	static
+../Drivers/Src/stm32f446xx_gpio.c:137:6:GPIO_WriteToOutputPin	16	static
+../Drivers/Src/stm32f446xx_gpio.c:149:6:GPIO_WriteToOutputPort	16	static
+../Drivers/Src/stm32f446xx_gpio.c:156:6:GPIO_TogglePin	16	static
+../Drivers/Src/stm32f446xx_gpio.c:171:6:GPIO_IRQ_ITConfig	24	static
+../Drivers/Src/stm32f446xx_gpio.c:205:6:GPIO_IRQ_PrioConfig	24	static
+../Drivers/Src/stm32f446xx_gpio.c:215:6:GPIO_IRQHandler	16	static
+../Drivers/Src/stm32f446xx_gpio.c:229:28:GPIO_Interrupt_Callback	16	static
+../Drivers/Src/stm32f446xx_gpio.c:234:10:GetPortvalueFromGPIOBaseAddr	16	static
